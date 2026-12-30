@@ -12,4 +12,4 @@ Exposure time: 200 ms
 Reconstruction software: The dataset analyzed in this study was reconstructed using the FDK (Feldkamp–Davis–Kress) algorithm, with the RAFT_BY_FRAMES filter (Paganin filter) and the RAFT_ALL_STRIPES filter to minimize ring artifacts.
 
 02_Raw_Micrographs
-This section contains the original microscopy images (micrographs) used for morphological documentation and anatomical characterization.
+This section contains the original microscopy images (micrographs) used for the morphological documentation and anatomical characterization of the heart of *Melipona quadrifasciata*, including the images that were subsequently processed for publication.
